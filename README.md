@@ -3,7 +3,7 @@
 <!-- <img  src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif"  style="width:100%"  /> -->
 <h3>我使用的技术栈 Stacks I work with</h3>
 <p align="center">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=vue,vite,ts,pinia,vitest,nodejs,js,unocss,sass" />
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=vue,vite,ts,pinia,vitest,nodejs,js,unocss,sass,rust,go" />
 </p>
 <h3>我使用的工具 Tools I use</h3>
 <p align="center">
